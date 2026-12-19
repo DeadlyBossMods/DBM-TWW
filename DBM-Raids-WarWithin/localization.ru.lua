@@ -39,10 +39,10 @@ local L
 L= DBM:GetModLocalization(2612)
 
 L:SetOptionLocalization({
-	EggBreakerBehavior	= "Установить режим для разбивания яиц (перезапишет настройки всех остальных, если Вы являетесь лидером рейда)",
-	MatchBW				= DBM_COMMON_L.SQUARE_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.DIAMOND_ICON_SMALL ..", ".. DBM_COMMON_L.CROSS_ICON_SMALL .. " приоритет ближнего боя > дальнего боя > целителей (соответствует режиму BigWigs)",--По умолчанию
-	UseAllAscending		= "|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:0:16|t, |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:0:16|t, |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t, |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:0:16|t и т.д. с приоритетом ближнего боя > дальнего боя > целителей",
-	AvoidRedNPurple		= DBM_COMMON_L.SQUARE_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.STAR_ICON_SMALL ..", ".. DBM_COMMON_L.CIRCLE_ICON_SMALL .. " приоритет ближнего боя > дальнего боя > целителей",
+	EggBreakerBehavior	= "Режим разбивания яиц (перезапишет настройки остальных, если Вы лидер рейда)",
+	MatchBW				= DBM_COMMON_L.SQUARE_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.DIAMOND_ICON_SMALL ..", ".. DBM_COMMON_L.CROSS_ICON_SMALL .. " приоритет: ближний бой > дальний бой > целители (как в BigWigs)",--По умолчанию
+	UseAllAscending		= "|TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:0:16:0:16|t, |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:16:32:0:16|t, |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:32:48:0:16|t, |TInterface\\TargetingFrame\\UI-RaidTargetingIcons.blp:13:13:0:0:64:64:48:64:0:16|t и т.д. приоритет: ближний бой > дальний бой > целители",
+	AvoidRedNPurple		= DBM_COMMON_L.SQUARE_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.STAR_ICON_SMALL ..", ".. DBM_COMMON_L.CIRCLE_ICON_SMALL .. " приоритет: ближний бой > дальний бой > целители",
 	DisableIconsForRaid	= "Отключить иконки и показывать крики без иконок",
 	DisableAllForRaid	= "Полностью отключить иконки и крики"
 })
@@ -68,10 +68,10 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2602)
 
 L:SetOptionLocalization({
-	ToxinBehavior		= "Установить режим для $spell:437592 (перезапишет настройки всех остальных, если Вы лидер рейда)",
-	MatchBW				= DBM_COMMON_L.SQUARE_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.DIAMOND_ICON_SMALL ..", ".. DBM_COMMON_L.STAR_ICON_SMALL ..", ".. DBM_COMMON_L.CIRCLE_ICON_SMALL .. " (все сложности) с приоритетом ближнего боя > дальнего боя > целителей (соответствует режиму Bigwigs)",--По умолчанию
-	UseAllAscending		= DBM_COMMON_L.STAR_ICON_SMALL ..", ".. DBM_COMMON_L.CIRCLE_ICON_SMALL ..", ".. DBM_COMMON_L.DIAMOND_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.MOON_ICON_SMALL .. " (все сложности) с приоритетом ближнего боя > дальнего боя > целителей",
-	DisableIconsForRaid	= "Отключить иконки и показывать крики без иконок",
+	ToxinBehavior		= "Режим для $spell:437592 (перезапишет настройки остальных, если Вы лидер рейда)",
+	MatchBW				= DBM_COMMON_L.SQUARE_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.DIAMOND_ICON_SMALL ..", ".. DBM_COMMON_L.STAR_ICON_SMALL ..", ".. DBM_COMMON_L.CIRCLE_ICON_SMALL .. " (все сложности), приоритет: ближний бой > дальний бой > целители (как в BigWigs)",--По умолчанию
+	UseAllAscending		= DBM_COMMON_L.STAR_ICON_SMALL ..", ".. DBM_COMMON_L.CIRCLE_ICON_SMALL ..", ".. DBM_COMMON_L.DIAMOND_ICON_SMALL ..", ".. DBM_COMMON_L.TRIANGLE_ICON_SMALL ..", ".. DBM_COMMON_L.MOON_ICON_SMALL .. " (все сложности), приоритет: ближний бой > дальний бой > целители",
+	DisableIconsForRaid	= "Отключить иконки, крики оставить (без иконок)",
 	DisableAllForRaid	= "Полностью отключить иконки и крики"
 })
 
@@ -85,7 +85,7 @@ L:SetGeneralLocalization({
 })
 
 L:SetMiscLocalization({
-	AutoPotioned	= "Автоматически используемое зелье (Примечание: DBM не будет автоматически использовать зелье, если у Вас уже есть дебафф). Вы можете отключить это в настройках, если не хотите, чтобы зелье использовалось автоматически."
+	AutoPotioned	= "Зелье используется автоматически (DBM не применит его, если на Вас уже есть дебафф). Отключается в настройках."
 })
 
 ---------------------------
@@ -99,7 +99,7 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2640)
 
 L:SetOptionLocalization({
-	AdvancedBossFiltering	= "Активно сканировать расстояние до каждого из боссов и автоматически скрывать определенные оповещения и таймеры исчезновения для боссов, рядом с которыми Вы НЕ находитесь (более 60 м.)"
+	AdvancedBossFiltering	= "Постоянно проверять дистанцию до боссов и скрывать отдельные предупреждения и таймеры тех, кто дальше 60 м от Вас"
 })
 
 ---------------------------
@@ -122,11 +122,11 @@ L:SetMiscLocalization({
 L= DBM:GetModLocalization(2653)
 
 L:SetWarningLocalization{
-	specWarnPolGen	= "Изменение на %s - 3 сек.",
+	specWarnPolGen	= "Смена заряда на %s через 3 сек.",
 }
 
 L:SetOptionLocalization({
-	specWarnPolGen	= "Показывать спецпредупреждение, когда $spell:1216802 меняет заряд на $spell:1216911 или $spell:1216934"
+	specWarnPolGen	= "Спецпредупреждение о смене заряда $spell:1216802 на $spell:1216911 или $spell:1216934"
 })
 
 ---------------------------
